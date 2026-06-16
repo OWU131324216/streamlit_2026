@@ -25,10 +25,8 @@ if st.sidebar.button("決定"):
 
     if selected_color == "赤色":
         with col1:
-
             st.image("https://zukan.pokemon.co.jp/zukan-api/up/images/index/ce7a495289998df2591b160b05db6ab2.png")
         with col2:
-
             st.header("ブースター")
             st.write("ほのおタイプ")
             with st.expander("詳細"):
@@ -118,7 +116,7 @@ if st.sidebar.button("決定"):
     elif selected_color == "茶色":
         with col1:
             st.image("https://zukan.pokemon.co.jp/zukan-api/up/images/index/326507f5595907c72d74ac8ea686a6ce.png")
-                    with col2:
+        with col2:
             st.header("イーブイ")
             st.write("ノーマルタイプ")
             with st.expander("詳細"):
